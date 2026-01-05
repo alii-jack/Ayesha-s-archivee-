@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayesha's Archivee</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Animate.css CDN for animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#belts">Belts</a></li>
+    <li><a href="#bags">Bags</a></li>
+    <li><a href="#makeup">Makeup Kits</a></li>
+    <li><a href="#cart">Cart</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<header id="home" class="hero animate__animated animate__fadeInDown">
+  <h1>Welcome to Ayesha's Archivee</h1>
+  <p>Your Boutique for Second-Hand Accessories</p>
+</header>
+
+<!-- Belts Section -->
+<section id="belts" class="product-section">
+  <h2 class="animate__animated animate__fadeInLeft">Belts Collection</h2>
+  <div class="product-grid">
+    <div class="product animate__animated animate__fadeInUp">
+      <img src="images/belt1.jpg" alt="Belt 1">
+      <p>Belt 1</p>
+      <button onclick="addToCart('Belt 1', 1200)">Add to Cart</button>
+    </div>
+    <div class="product animate__animated animate__fadeInUp">
+      <img src="images/belt2.jpg" alt="Belt 2">
+      <p>Belt 2</p>
+      <button onclick="addToCart('Belt 2', 1500)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- Bags Section -->
+<section id="bags" class="product-section">
+  <h2 class="animate__animated animate__fadeInLeft">Bags Collection</h2>
+  <div class="product-grid">
+    <div class="product animate__animated animate__fadeInUp">
+      <img src="images/redbag.jpg" alt="Red Bag">
+      <p>Red Bag</p>
+      <button onclick="addToCart('Red Bag', 2200)">Add to Cart</button>
+    </div>
+    <div class="product animate__animated animate__fadeInUp">
+      <img src="images/bluebag.jpg" alt="Blue Bag">
+      <p>Blue Bag</p>
+      <button onclick="addToCart('Blue Bag', 2500)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- Makeup Section -->
+<section id="makeup" class="product-section">
+  <h2 class="animate__animated animate__fadeInLeft">Makeup Kits Collection</h2>
+  <div class="product-grid">
+    <div class="product animate__animated animate__fadeInUp">
+      <img src="images/makeup1.jpg" alt="Makeup Kit 1">
+      <p>Makeup Kit 1</p>
+      <button onclick="addToCart('Makeup Kit 1', 1800)">Add to Cart</button>
+    </div>
+    <div class="product animate__animated animate__fadeInUp">
+      <img src="images/makeup2.jpg" alt="Makeup Kit 2">
+      <p>Makeup Kit 2</p>
+      <button onclick="addToCart('Makeup Kit 2', 2000)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- Customer Reviews -->
+<section class="reviews animate__animated animate__fadeInUp">
+  <h2>Customer Reviews</h2>
+  <div class="review">
+    <img src="images/review.png" alt="Review">
+    <p>"Amazing boutique! Loved the quality."</p>
+  </div>
+</section>
+
+<!-- Cart Section -->
+<section id="cart" class="cart animate__animated animate__fadeInUp">
+  <h2>Shopping Cart</h2>
+  <button onclick="checkout()">Checkout</button>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Contact: ayeshajamilrao891@gmail.com | JazzCash/EasyPaisa: +923467942497</p>
+</footer>
+
+<script src="cart.js"></script>
+
+</body>
+</html>
